@@ -22,3 +22,12 @@ $ npm run start:dev
 $ npm run test
 
 ```
+
+
+## API
+
+```Postman
+# GET
+$ http://localhost:3000/matches/1
+
+```
